@@ -7,7 +7,7 @@ const experiences = [
     role: 'Fullstack Developer',
     company: 'Hyperscal Digital Indonesia',
     location: 'Jakarta',
-    period: '12/2025 – Present',
+    period: '12/2025 – 11/2026',
     tech: 'Golang (Gin), Next JS, RESTful APIs, Kafka, Document Parsing',
     responsibilities: [
       'Architected payment parsing services handling multi-format payment payloads with high accuracy.',
