@@ -1,0 +1,342 @@
+/* Portfolio Page Styles (Bootstrap 4 compatible) */
+
+.portfolio-header-card {
+  background: #ffffff;
+  border: 1px solid #e1e4e8;
+  border-radius: 14px;
+  padding: 1.75rem;
+  box-shadow: 0 2px 10px rgba(140, 149, 159, 0.08);
+}
+
+.portfolio-filter-btn {
+  border-radius: 8px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  padding: 0.45rem 0.95rem;
+  border: 1px solid #dee2e6;
+  background-color: #f8f9fa;
+  color: #495057;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.portfolio-filter-btn:hover {
+  background-color: #e9ecef;
+  color: #212529;
+}
+
+.portfolio-filter-btn.active {
+  background-color: #212529;
+  border-color: #212529;
+  color: #ffffff;
+}
+
+.portfolio-section-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.portfolio-section-icon.featured {
+  background-color: rgba(22, 78, 63, 0.1);
+  color: #164e3f;
+}
+
+.portfolio-section-icon.earlier {
+  background-color: #e9ecef;
+  color: #495057;
+}
+
+.portfolio-highlight-pill {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #164e3f;
+  background-color: rgba(25, 135, 84, 0.1);
+  border: 1px solid rgba(25, 135, 84, 0.25);
+  border-radius: 999px;
+  padding: 0.25rem 0.75rem;
+}
+
+.portfolio-card {
+  border: 1px solid #e1e4e8 !important;
+  border-radius: 12px !important;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.portfolio-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(140, 149, 159, 0.18) !important;
+  border-color: rgba(22, 78, 63, 0.4) !important;
+}
+
+.portfolio-visual-wrap {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%; /* 16:9 fallback */
+  overflow: hidden;
+  border-bottom: 1px solid #e5e7eb;
+  background-color: #f4f5f2;
+}
+
+.portfolio-visual-wrap.featured-ratio {
+  padding-top: 62.5%; /* 16:10 */
+}
+
+.portfolio-visual-inner {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.portfolio-visual-inner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.portfolio-latest-badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #164e3f;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 999px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.portfolio-badge-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: #6ee7b7;
+  display: inline-block;
+}
+
+.portfolio-tech-pill {
+  display: inline-block;
+  padding: 0.2rem 0.55rem;
+  font-size: 12px;
+  font-weight: 500;
+  background-color: #f8f9fa;
+  color: #374151;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+}
+
+.portfolio-btn-primary {
+  background-color: #164e3f !important;
+  border-color: #164e3f !important;
+  color: #ffffff !important;
+  font-weight: 500;
+}
+
+.portfolio-btn-primary:hover {
+  background-color: #113d31 !important;
+  border-color: #113d31 !important;
+}
+
+/* Mini-UI Preview: UMKM POS & KimiFun */
+.mini-ui {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  font-size: 10px;
+  user-select: none;
+  overflow: hidden;
+  background-color: #f4f5f2;
+}
+
+.mini-ui.kimifun {
+  background-color: #f7f7f4;
+}
+
+.mini-ui-sidebar {
+  width: 30%;
+  background-color: #ffffff;
+  border-right: 1px solid #e7e5e4;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.mini-ui-brand-icon {
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  background-color: #164e3f;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.mini-ui-brand-icon.kimifun-icon {
+  background-color: #11241e;
+  color: #6ee7b7;
+}
+
+.mini-ui-nav-active {
+  background-color: #164e3f;
+  color: #ffffff;
+  border-radius: 4px;
+  padding: 3px 6px;
+  font-size: 8px;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mini-ui-nav-active.kimifun-active {
+  background-color: #f5f5f4;
+  color: #1c1917;
+}
+
+.mini-ui-nav-item {
+  color: #78716c;
+  padding: 2px 6px;
+  font-size: 8px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mini-ui-main {
+  flex: 1;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow: hidden;
+}
+
+.mini-ui-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+.mini-ui-card {
+  background-color: #ffffff;
+  border: 1px solid rgba(231, 229, 228, 0.9);
+  border-radius: 6px;
+  padding: 6px;
+}
+
+.mini-ui-perm-chip {
+  background-color: #f5f5f4;
+  border: 1px solid #e7e5e4;
+  color: #44403c;
+  padding: 2px 5px;
+  border-radius: 4px;
+  font-size: 7px;
+  font-family: monospace;
+}
+
+.mini-ui-class-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #fafaf9;
+  border: 1px solid rgba(231, 229, 228, 0.8);
+  border-radius: 4px;
+  padding: 4px 8px;
+}
+
+/* Earlier Project Gradient Preview */
+.earlier-preview {
+  width: 100%;
+  height: 100%;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+  user-select: none;
+  color: #ffffff;
+}
+
+.earlier-preview-dots {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.earlier-preview-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.28);
+}
+
+.earlier-preview-badge {
+  font-size: 11px;
+  font-weight: 500;
+  padding: 2px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.earlier-preview-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.earlier-bg-coffee { background: linear-gradient(135deg, #451a03, #292524, #1c1917); }
+.earlier-bg-socomm { background: linear-gradient(135deg, #1e293b, #1e293b, #1e1b4b); }
+.earlier-bg-staffing { background: linear-gradient(135deg, #27272a, #1e293b, #0f172a); }
+.earlier-bg-volunteer { background: linear-gradient(135deg, #0f172a, #1e293b, #042f2e); }
+.earlier-bg-tourism { background: linear-gradient(135deg, #022c22, #134e4a, #0f172a); }
+.earlier-bg-automotive { background: linear-gradient(135deg, #171717, #27272a, #450a0a); }
+
+.portfolio-modal-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 3;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: none;
+  background-color: rgba(255, 255, 255, 0.95);
+  color: #1f2937;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+
+.portfolio-modal-close:hover {
+  background-color: #ffffff;
+}

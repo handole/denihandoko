@@ -31,7 +31,7 @@ const Home = () => {
       <Jumbotron className="hero-jumbotron p-4 p-md-5 mb-4">
         <h1 className="display-4 font-weight-bold">Hello, world!</h1>
         <p className="lead mt-3 text-secondary">
-          I am <strong>Denih Handoko</strong>, a <strong>Software Engineer — Python | Golang</strong> with 6+ years of experience building scalable APIs and high-performance backend systems.
+          I am <strong>Denih Handoko</strong>, a <strong>Software Engineer — Python | Golang</strong> with 8+ years of experience building scalable APIs and high-performance backend systems.
         </p>
         <hr className="my-4" />
         <p className="text-muted" style={{ lineHeight: '1.7', fontSize: '15.5px' }}>
@@ -46,8 +46,8 @@ const Home = () => {
           </Button>
           <Button
             tag="a"
-            href="/CV_Denih_Handoko.pdf"
-            download="CV_Denih_Handoko.pdf"
+            href="/CV-Denihhandoko.pdf"
+            download="CV-Denihhandoko.pdf"
             color="success"
             className="mr-2 mb-2 font-weight-bold px-3"
           >

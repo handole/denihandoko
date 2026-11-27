@@ -16,7 +16,7 @@ const About = () => {
             <Col md="7" lg="8">
               <h3 className="mb-3 font-weight-bold text-dark">About Me</h3>
               <p className="text-secondary mb-4" style={{ fontSize: '15px', lineHeight: '1.7' }}>
-                Backend & Fullstack Software Engineer with 6+ years of hands-on experience building scalable APIs, event-driven microservices, and robust data integration systems. Specialized in Python (FastAPI, Django, Flask) and Golang (Gin), with deep exposure to e-commerce engines, document parsing pipelines, and automated payment gateways.
+                Backend & Fullstack Software Engineer with 8+ years of hands-on experience building scalable APIs, event-driven microservices, and robust data integration systems. Specialized in Python (FastAPI, Django, Flask) and Golang (Gin), with deep exposure to e-commerce engines, document parsing pipelines, and automated payment gateways.
               </p>
               <div className="p-3 bg-white rounded shadow-sm border mb-3">
                 <Row className="align-items-center">
@@ -34,7 +34,7 @@ const About = () => {
                     <p className="mb-2 text-secondary">: PKN STMIK LPKIA (Information Technology)</p>
                     <p className="mb-2">: <a href="mailto:handokodenih@gmail.com" className="text-dark font-weight-bold">handokodenih@gmail.com</a></p>
                     <p className="mb-2">: <a href="https://www.linkedin.com/in/denih-handoko-79584656" target="_blank" rel="noopener noreferrer" className="text-primary font-weight-bold">linkedin.com/in/denih-handoko ↗</a></p>
-                    <p className="mb-0">: <a href="/CV_Denih_Handoko.pdf" download="CV_Denih_Handoko.pdf" className="text-success font-weight-bold">Download CV (PDF) ⤓</a></p>
+                    <p className="mb-0">: <a href="/CV-Denihhandoko.pdf" download="CV-Denihhandoko.pdf" className="text-success font-weight-bold">Download CV (PDF) ⤓</a></p>
                   </Col>
                 </Row>
               </div>

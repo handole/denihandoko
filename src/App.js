@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import './App.css';
-import { BrowserRouter as Router, Route, Switch, Link } from 'react-router-dom';
+import { BrowserRouter as Router, Route, Switch, Link, Redirect } from 'react-router-dom';
 import Home from './components/Home';
 import About from './components/About';
 import Portofolio from './components/Portofolio';
@@ -104,8 +104,8 @@ const App = () => {
                 </NavItem>
                 <NavItem className="ml-2">
                   <a
-                    href="/CV_Denih_Handoko.pdf"
-                    download="CV_Denih_Handoko.pdf"
+                    href="/CV-Denihhandoko.pdf"
+                    download="CV-Denihhandoko.pdf"
                     className="btn btn-outline-light btn-sm px-3 font-weight-bold"
                     style={{ borderRadius: '20px' }}
                   >
@@ -185,8 +185,8 @@ const App = () => {
             </a>
             <div className="px-3 pt-3">
               <a
-                href="/CV_Denih_Handoko.pdf"
-                download="CV_Denih_Handoko.pdf"
+                href="/CV-Denihhandoko.pdf"
+                download="CV-Denihhandoko.pdf"
                 className="btn btn-outline-light btn-block font-weight-bold"
                 onClick={closeSidebar}
               >
@@ -209,6 +209,7 @@ const App = () => {
               <Route path="/about" component={About} />
               <Route path="/experience" component={Experience} />
               <Route path="/portofolio" component={Portofolio} />
+              <Redirect to="/" />
             </Switch>
           </Container>
         </main>

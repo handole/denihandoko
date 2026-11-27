@@ -49,6 +49,7 @@ const experiences = [
   {
     id: 4,
     role: 'Fullstack Developer',
+    employmentType: 'Freelance',
     company: 'SOSARO',
     location: 'Jakarta',
     period: '06/2019 – 10/2019',
@@ -81,8 +82,18 @@ const Experience = () => {
         <Card key={item.id} className="mb-4 modern-card">
           <CardBody>
             <div className="d-flex flex-column flex-md-row justify-content-between align-items-md-center mb-1">
-              <h5 className="font-weight-bold mb-1 mb-md-0 text-dark">
-                {item.role} <span className="font-weight-normal text-muted">— {item.company}, {item.location}</span>
+              <h5 className="font-weight-bold mb-1 mb-md-0 text-dark d-flex flex-wrap align-items-center" style={{ gap: '8px' }}>
+                <span>
+                  {item.role} <span className="font-weight-normal text-muted">— {item.company}, {item.location}</span>
+                </span>
+                {item.employmentType && (
+                  <span
+                    className="badge badge-warning text-dark px-2 py-1"
+                    style={{ fontSize: '11px', fontWeight: 600 }}
+                  >
+                    {item.employmentType}
+                  </span>
+                )}
               </h5>
               <span className="badge-highlight px-2 py-1 align-self-start align-self-md-auto font-weight-bold" style={{ fontSize: '12px' }}>
                 {item.period}

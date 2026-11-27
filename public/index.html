@@ -9,7 +9,7 @@
     <meta name="theme-color" content="#000000" />
     <meta
       name="description"
-      content="Denih Handoko — Senior Backend & Fullstack Software Engineer with 6+ years of experience specializing in Python (FastAPI, Django), Golang (Gin), Microservices, and scalable APIs."
+      content="Denih Handoko — Senior Backend & Fullstack Software Engineer with 8+ years of experience specializing in Python (FastAPI, Django), Golang (Gin), Microservices, and scalable APIs."
     />
     <meta name="keywords" content="Denih Handoko, Software Engineer, Backend Developer, Golang, Python, FastAPI, Django, Gin, Microservices, RESTful API" />
     <meta name="author" content="Denih Handoko" />
@@ -29,6 +29,25 @@
     <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
     <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
     <title>Denih Handoko | Software Engineer (Python & Golang)</title>
+    <script type="text/javascript">
+      // Restore clean URL from GitHub Pages 404.html SPA redirect
+      (function (l) {
+        if (l.search[1] === '/') {
+          var decoded = l.search
+            .slice(1)
+            .split('&')
+            .map(function (s) {
+              return s.replace(/~and~/g, '&');
+            })
+            .join('?');
+          window.history.replaceState(
+            null,
+            null,
+            l.pathname.slice(0, -1) + decoded + l.hash
+          );
+        }
+      })(window.location);
+    </script>
   </head>
   <body>
     <noscript>You need to enable JavaScript to run this app.</noscript>
